@@ -393,3 +393,12 @@
 ### 12.我要不要同时注册很多个AI工具？
 
 没必要。AI工具数量很多，但真正高频使用的可能就三五个。更建议先按需求选择：日常问答选一个通用AI助手，资料整理选一个AI搜索或长文阅读工具，办公场景选一个文档/PPT工具，图片视频场景再单独选生成类工具。先把常用工具用熟，比盲目收藏几十个工具更有价值。
+
+## 跟国内AI工具相关的其他文章：
+
+* <a href="https://github.com/aitoolguides/ai-tools">国外AI工具盘点</a>
+* <a href="https://github.com/aitoolguides/ai-writing-tools">AI写作工具盘点</a>
+* <a href="https://github.com/aitoolguides/ai-drawing-tools">AI绘图工具盘点</a>
+* <a href="https://github.com/aitoolguides/ai-video-tools">AI视频工具盘点</a>
+* <a href="https://github.com/aitoolguides/chatgpt-prompts">ChatGPT提示词</a>
+* <a href="https://github.com/aitoolguides/chatgpt-plus">ChatGPT充值</a>
