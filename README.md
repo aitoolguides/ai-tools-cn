@@ -10,7 +10,7 @@
 
 <blockquote>
 
-**小提示**：我们会定期更新这份国内AI工具合集，大家可以给我们点一个小小的“Star”，方便以后回来查阅！
+**小提示**：我们会定期更新这份国内AI工具合集，大家可以点击右上角的“Star”，方便以后回来查阅！
 
 </blockquote>
 
@@ -23,7 +23,7 @@
 * <a href="https://www.kimi.com/">Kimi</a>：遇到篇幅很长的报告、论文和其他文档，可以用它阅读、分析和整理资料。
 * <a href="https://wenxin.baidu.com/">文心助手</a>：背靠百度丰富的搜索资源，查找中文资料、处理学习和办公任务都比较方便。
 * <a href="https://xinghuo.xfyun.cn/">讯飞星火</a>：在中文语音交互、文字处理和教育学习方面颇有特色。
-* <a href="https://chatglm.cn/">智谱清言（AgentMore）</a>：除了日常问答，还能让多个AI智能体分工处理复杂任务。
+* <a href="https://chatglm.cn/">智谱清言</a>：除了日常问答，还能让多个AI智能体分工处理复杂任务。
 * <a href="https://chat.stepfun.com/">阶跃AI</a>：可以通过文字、图片和语音与AI交流，支持多模态内容理解。
 * <a href="https://www.lingguang.com/">灵光</a>：不会写代码也没关系，说出自己的想法，就能生成一个可以交互使用的小应用。
 
@@ -109,7 +109,7 @@
 * <a href="https://jimeng.jianying.com/">即梦AI</a>：图片和视频可以在同一个平台制作，方便将自己生成的图片变成动态视频。
 * <a href="https://www.vidu.cn/">Vidu</a>：支持多参考图生成，制作多个镜头时有助于保持人物和物体的一致性。
 * <a href="https://hailuoai.com/">海螺AI</a>：在人物表情、情绪变化和具有故事感的视频镜头方面颇有特色。
-* <a href="https://pai.video/">拍我AI（PixVerse国内版）</a>：内置不少有趣的视频特效，做创意短视频和社交媒体内容比较方便。
+* <a href="https://pai.video/">拍我AI</a>：PixVerse国内版，内置不少有趣的视频特效，做创意短视频和社交媒体内容比较方便。
 * <a href="https://www.tapnow.ai/">TapNow</a>：可以在一张创作画布上管理素材、分镜和视频生成流程。
 * <a href="https://www.oiioii.ai/zh/">OiiOii</a>：专门针对动画创作设计，可以辅助完成角色设定、故事分镜和动画制作。
 * <a href="https://www.liblib.tv/">LibTV</a>：把剧本、分镜、图片和视频生成等环节放在同一个工作台，适合制作AI短片和短剧。
@@ -173,7 +173,7 @@
 
 * <a href="https://www.bohrium.com/">玻尔</a>：面向科研人员的AI科研平台，可以检索论文、整理研究资料和开展科学计算。
 * <a href="https://www.aminer.cn/">AMiner</a>：除了查论文，还能查学者、研究方向、论文引用关系及相关科研成果。
-* <a href="https://ai.cnki.net/">CNKI AI（中国知网）</a>：结合知网的学术文献资源进行AI检索、文献问答和研究资料整理。
+* <a href="https://ai.cnki.net/">CNKI AI</a>：中国知网，结合知网的学术文献资源进行AI检索、文献问答和研究资料整理。
 * <a href="https://paper.iflytek.com/">星火科研助手</a>：由科大讯飞与中国科学院文献情报中心合作开发，围绕文献研读和科研工作提供AI辅助。
 * <a href="https://www.zhangqiaokeyan.com/">掌桥科研</a>：可以查找中外学术论文、专利、科技报告等不同类型的科研资料。
 * <a href="https://www.xljsci.com/">小绿鲸</a>：阅读英文论文时，可以边看原文边翻译、做笔记和管理文献。
